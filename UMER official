@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UJ Hunter Gaming</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="assets/images/logo.png" alt="UJ Hunter Gaming">
+<span>UJ Hunter Gaming</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="tournaments.html">Tournament</a>
+
+<a href="payment.html">Payment</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>WELCOME TO</h1>
+
+<h2>UJ HUNTER GAMING</h2>
+
+<p>
+Free Fire Gamer • Content Creator • Tournament Player
+</p>
+
+<div class="buttons">
+
+<a class="btn red" href="https://www.instagram.com/uj_hunter_01" target="_blank">
+Instagram
+</a>
+
+<a class="btn blue" href="https://www.tiktok.com/@uj_hunter" target="_blank">
+TikTok
+</a>
+
+<a class="btn green" href="https://wa.me/923075986903" target="_blank">
+WhatsApp
+</a>
+
+<a class="btn yellow" href="https://www.facebook.com/profile.php?id=61562392741680" target="_blank">
+Facebook
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Why Follow UJ Hunter?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🔥 Daily Content</h3>
+<p>High quality Free Fire videos and reels.</p>
+</div>
+
+<div class="card">
+<h3>🏆 Custom Rooms</h3>
+<p>Weekly custom room matches.</p>
+</div>
+
+<div class="card">
+<h3>🎮 Gameplay Tips</h3>
+<p>Improve your gameplay with pro tips.</p>
+</div>
+
+<div class="card">
+<h3>🎥 YouTube</h3>
+<p>Coming Soon...</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="social">
+
+<h2>Follow Me</h2>
+
+<div class="social-links">
+
+<a href="https://www.instagram.com/uj_hunter_01" target="_blank">
+Instagram
+</a>
+
+<a href="https://www.tiktok.com/@uj_hunter" target="_blank">
+TikTok
+</a>
+
+<a href="https://www.facebook.com/profile.php?id=61562392741680" target="_blank">
+Facebook
+</a>
+
+<a href="https://wa.me/923075986903" target="_blank">
+WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Payment Details</h3>
+
+<p>
+EasyPaisa<br>
+Muhammad Afzal<br>
+03115690553
+</p>
+
+<p>
+JazzCash<br>
+Muhammad Afzal<br>
+03075986903
+</p>
+
+<p>
+© 2026 UJ Hunter Gaming
+</p>
+
+</footer>
+
+</body>
+</html>
+/* =========================
+   UJ Hunter Gaming CSS
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* Header */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:26px;
+font-weight:bold;
+color:#ff2b2b;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+border:3px solid red;
+box-shadow:0 0 20px red;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ff2b2b;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:url("../images/hero-bg.jpg") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+text-align:center;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.65);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:35px;
+letter-spacing:5px;
+}
+
+.hero h2{
+font-size:70px;
+color:#ff2b2b;
+text-shadow:0 0 20px red;
+margin:15px 0;
+}
+
+.hero p{
+font-size:22px;
+color:#ddd;
+margin-bottom:30px;
+}
+
+/* Buttons */
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.btn{
+padding:15px 30px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.red{
+background:#ff2b2b;
+color:white;
+}
+
+.blue{
+background:#0099ff;
+color:white;
+}
+
+.green{
+background:#00c853;
+color:white;
+}
+
+.yellow{
+background:#ffc107;
+color:black;
+}
+
+.btn:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 20px white;
+}
+
+/* Features */
+
+.features{
+padding:90px 8%;
+background:#111;
+}
+
+.features h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#181818;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:1px solid #333;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:red;
+box-shadow:0 0 25px red;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#ff2b2b;
+}
+
+/* Social */
+
+.social{
+padding:80px 8%;
+text-align:center;
+}
+
+.social h2{
+margin-bottom:30px;
+font-size:40px;
+}
+
+.social-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.social-links a{
+padding:15px 30px;
+background:#222;
+border-radius:50px;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.social-links a:hover{
+background:red;
+}
+
+/* Footer */
+
+footer{
+padding:40px;
+background:#111;
+text-align:center;
+border-top:2px solid red;
+}
+
+footer p{
+margin:12px 0;
+color:#bbb;
+}
+
+/* WhatsApp Floating Button */
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:18px;
+border-radius:50%;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 0 20px #25D366;
+z-index:999;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+margin:8px;
+display:inline-block;
+}
+
+.hero h2{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+// ==========================
+// UJ Hunter Gaming Script
+// ==========================
+
+// Loading Screen
+window.addEventListener("load", () => {
+    const loader = document.querySelector(".loader");
+
+    if (loader) {
+        loader.style.opacity = "0";
+
+        setTimeout(() => {
+            loader.style.display = "none";
+        }, 500);
+    }
+});
+
+// Smooth Scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+});
+
+// Fade Animation
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+
+    });
+
+});
+
+document.querySelectorAll(".card").forEach(card => {
+    observer.observe(card);
+});
+
+// Scroll Button
+
+const scrollBtn = document.createElement("button");
+
+scrollBtn.innerHTML = "⬆";
+
+scrollBtn.className = "scrollTop";
+
+document.body.appendChild(scrollBtn);
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+
+        scrollBtn.style.display = "block";
+
+    } else {
+
+        scrollBtn.style.display = "none";
+
+    }
+
+});
+
+scrollBtn.onclick = () => {
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+// Theme Toggle
+
+const themeBtn = document.createElement("button");
+
+themeBtn.innerHTML="🌙";
+
+themeBtn.className="themeBtn";
+
+document.body.appendChild(themeBtn);
+
+themeBtn.onclick=()=>{
+
+document.body.classList.toggle("light");
+
+};
+
+// Active Navbar
+
+const links=document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+links.forEach(a=>a.classList.remove("active"));
+
+link.classList.add("active");
+
+});
+
+});
+
+console.log("UJ Hunter Gaming Loaded Successfully");
+.scrollTop{
+position:fixed;
+right:25px;
+bottom:90px;
+padding:15px;
+background:red;
+color:white;
+border:none;
+border-radius:50%;
+display:none;
+cursor:pointer;
+font-size:20px;
+z-index:999;
+}
+
+.themeBtn{
+position:fixed;
+left:20px;
+bottom:20px;
+padding:15px;
+border:none;
+border-radius:50%;
+background:#222;
+color:white;
+cursor:pointer;
+font-size:22px;
+z-index:999;
+}
+
+.light{
+background:white;
+color:black;
+}
+
+.card{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+<script src="assets/js/script.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About | UJ Hunter Gaming</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="assets/images/logo.png">
+
+<span>UJ Hunter Gaming</span>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html" class="active">About</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="tournaments.html">Tournament</a>
+
+<a href="payment.html">Payment</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="about" style="padding:140px 8%;">
+
+<h1 style="text-align:center;font-size:55px;color:red;">
+ABOUT UJ HUNTER
+</h1>
+
+<p style="text-align:center;font-size:20px;margin-top:20px;color:#ccc;">
+
+Welcome to <b>UJ Hunter Gaming</b>.
+
+I am a passionate <b>Free Fire Content Creator</b> who shares gameplay videos, highlights, tips & tricks, and tournament updates.
+
+</p>
+
+<br><br>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>🎮 Gaming</h2>
+
+<p>
+
+Daily Free Fire Gameplay
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tournament</h2>
+
+<p>
+
+Custom Room Events & Community Matches
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>📱 Social Media</h2>
+
+<p>
+
+Follow me on Instagram, TikTok & Facebook.
+
+</p>
+
+</div>
+
+</div>
+
+<br><br>
+
+<h2 style="text-align:center;color:red;">
+Follow Me
+</h2>
+
+<div class="buttons" style="justify-content:center;">
+
+<a class="btn red"
+href="https://www.instagram.com/uj_hunter_01"
+target="_blank">
+Instagram
+</a>
+
+<a class="btn blue"
+href="https://www.tiktok.com/@uj_hunter"
+target="_blank">
+TikTok
+</a>
+
+<a class="btn yellow"
+href="https://www.facebook.com/profile.php?id=61562392741680"
+target="_blank">
+Facebook
+</a>
+
+<a class="btn green"
+href="https://wa.me/923075986903"
+target="_blank">
+WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 UJ Hunter Gaming
+</p>
+
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | UJ Hunter Gaming</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+.gallery{
+padding:120px 8% 80px;
+background:#0d0d0d;
+}
+
+.gallery h1{
+text-align:center;
+font-size:50px;
+color:#ff2b2b;
+margin-bottom:40px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:15px;
+border:2px solid #ff2b2b;
+transition:.4s;
+cursor:pointer;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px red;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="assets/images/logo.png">
+<span>UJ Hunter Gaming</span>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="tournaments.html">Tournament</a>
+<a href="payment.html">Payment</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="gallery">
+
+<h1>Gaming Gallery</h1>
+
+<div class="gallery-grid">
+
+<img src="assets/images/logo.png">
+<img src="assets/images/logo.png">
+<img src="assets/images/logo.png">
+<img src="assets/images/logo.png">
+<img src="assets/images/logo.png">
+<img src="assets/images/logo.png">
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 UJ Hunter Gaming</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | UJ Hunter Gaming</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+.contact{
+padding:120px 8%;
+background:#0d0d0d;
+}
+
+.contact h1{
+text-align:center;
+color:#ff2b2b;
+font-size:50px;
+margin-bottom:40px;
+}
+
+.contact-box{
+max-width:700px;
+margin:auto;
+background:#151515;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(255,0,0,.3);
+}
+
+.contact-box input,
+.contact-box textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+background:#222;
+border:1px solid #333;
+color:#fff;
+border-radius:10px;
+}
+
+.contact-box button{
+width:100%;
+padding:15px;
+background:#ff2b2b;
+border:none;
+color:#fff;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.contact-box button:hover{
+background:#d40000;
+}
+
+.social{
+text-align:center;
+margin-top:40px;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+padding:12px 20px;
+background:#222;
+color:#fff;
+text-decoration:none;
+border-radius:30px;
+}
+
+.social a:hover{
+background:#ff2b2b;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="assets/images/logo.png">
+<span>UJ Hunter Gaming</span>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="tournaments.html">Tournament</a>
+<a href="payment.html">Payment</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="contact">
+
+<h1>Contact Us</h1>
+
+<div class="contact-box">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+<div class="social">
+
+<a href="https://wa.me/923075986903" target="_blank">WhatsApp</a>
+
+<a href="https://www.instagram.com/uj_hunter_01" target="_blank">Instagram</a>
+
+<a href="https://www.tiktok.com/@uj_hunter" target="_blank">TikTok</a>
+
+<a href="https://www.facebook.com/profile.php?id=61562392741680" target="_blank">Facebook</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>EasyPaisa: Muhammad Afzal - 03115690553</p>
+
+<p>JazzCash: Muhammad Afzal - 03075986903</p>
+
+<p>© 2026 UJ Hunter Gaming</p>
+
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment | UJ Hunter Gaming</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+.payment{
+padding:120px 8%;
+background:#0b0b0b;
+min-height:100vh;
+}
+
+.payment h1{
+text-align:center;
+font-size:50px;
+color:#ff2b2b;
+margin-bottom:50px;
+}
+
+.pay-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.pay-card{
+background:#161616;
+padding:30px;
+border-radius:20px;
+border:2px solid #ff2b2b;
+text-align:center;
+transition:.4s;
+}
+
+.pay-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px red;
+}
+
+.pay-card h2{
+color:#ff2b2b;
+margin-bottom:20px;
+}
+
+.pay-card p{
+margin:12px 0;
+font-size:18px;
+}
+
+.copyBtn{
+margin-top:20px;
+padding:12px 25px;
+background:#ff2b2b;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+}
+
+.copyBtn:hover{
+background:#d40000;
+}
+
+.note{
+margin-top:50px;
+text-align:center;
+color:#ccc;
+font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="assets/images/logo.png">
+<span>UJ Hunter Gaming</span>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="tournaments.html">Tournament</a>
+<a href="payment.html">Payment</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="payment">
+
+<h1>Payment Methods</h1>
+
+<div class="pay-grid">
+
+<div class="pay-card">
+
+<h2>EasyPaisa</h2>
+
+<p><b>Name</b></p>
+
+<p>Muhammad Afzal</p>
+
+<p><b>Number</b></p>
+
+<p id="easy">03115690553</p>
+
+<button class="copyBtn"
+onclick="copyText('easy')">
+Copy Number
+</button>
+
+</div>
+
+<div class="pay-card">
+
+<h2>JazzCash</h2>
+
+<p><b>Name</b></p>
+
+<p>Muhammad Afzal</p>
+
+<p><b>Number</b></p>
+
+<p id="jazz">03075986903</p>
+
+<button class="copyBtn"
+onclick="copyText('jazz')">
+Copy Number
+</button>
+
+</div>
+
+</div>
+
+<div class="note">
+
+After payment, send the screenshot on WhatsApp.
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 UJ Hunter Gaming</p>
+
+</footer>
+
+<script>
+
+function copyText(id){
+
+let text=document.getElementById(id).innerText;
+
+navigator.clipboard.writeText(text);
+
+alert("Number Copied Successfully");
+
+}
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tournaments | UJ Hunter Gaming</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+
+.tournament{
+padding:120px 8%;
+background:#0d0d0d;
+min-height:100vh;
+}
+
+.title{
+text-align:center;
+font-size:55px;
+color:#ff2b2b;
+margin-bottom:50px;
+}
+
+.tour-card{
+
+max-width:700px;
+margin:auto;
+
+background:#161616;
+
+padding:35px;
+
+border-radius:20px;
+
+border:2px solid red;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.tour-card:hover{
+
+box-shadow:0 0 35px red;
+
+transform:translateY(-8px);
+
+}
+
+.tour-card h2{
+
+color:#ff2b2b;
+
+margin-bottom:20px;
+
+}
+
+.tour-card p{
+
+margin:15px 0;
+
+font-size:20px;
+
+}
+
+.register{
+
+display:inline-block;
+
+margin-top:25px;
+
+padding:15px 35px;
+
+background:red;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-size:20px;
+
+}
+
+.register:hover{
+
+background:white;
+
+color:red;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="assets/images/logo.png">
+
+<span>UJ Hunter Gaming</span>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="tournaments.html">Tournament</a>
+
+<a href="payment.html">Payment</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="tournament">
+
+<h1 class="title">
+
+🔥 Free Fire Tournament 🔥
+
+</h1>
+
+<div class="tour-card">
+
+<h2>Coming Soon</h2>
+
+<p>🎮 Game : Free Fire MAX</p>
+
+<p>💰 Prize Pool : Coming Soon</p>
+
+<p>📅 Date : Coming Soon</p>
+
+<p>⏰ Time : Coming Soon</p>
+
+<p>👥 Slots : 48 Players</p>
+
+<p>📍 Region : Pakistan</p>
+
+<a href="https://wa.me/923075986903"
+
+target="_blank"
+
+class="register">
+
+Register on WhatsApp
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 UJ Hunter Gaming</p>
+
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+# 🎮 UJ Hunter Gaming
+
+Welcome to **UJ Hunter Gaming**.
+
+A modern Free Fire gaming website created using HTML, CSS and JavaScript.
+
+---
+
+## 🌟 Features
+
+- 🎮 Gaming UI
+- 📱 Responsive Design
+- 🔥 Animated Homepage
+- 🖼 Gallery
+- 💳 EasyPaisa & JazzCash Payment
+- 📞 Contact Page
+- 🏆 Tournament Page
+- 🌙 Dark Theme
+- 💬 WhatsApp Button
+
+---
+
+## 📱 Social Media
+
+Instagram:
+https://www.instagram.com/uj_hunter_01
+
+TikTok:
+https://www.tiktok.com/@uj_hunter
+
+Facebook:
+https://www.facebook.com/profile.php?id=61562392741680
+
+YouTube:
+Coming Soon
+
+---
+
+## 💳 Payments
+
+EasyPaisa
+
+Muhammad Afzal
+
+03115690553
+
+JazzCash
+
+Muhammad Afzal
+
+03075986903
+
+---
+
+## 📞 Contact
+
+WhatsApp
+
+03075986903
+
+---
+
+© 2026 UJ Hunter Gaming
